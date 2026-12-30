@@ -1,0 +1,9 @@
+Nome;Altura (m);Peso (kg);Velocidade (km/h)
+Velociraptor;1;15;60
+Pteranodonte;2;25;55
+Estegossauro;4;5000;30
+Anquilossauro;2;6000;28
+Tiranossauro Rex;6;8000;27
+Triceratops;3;9000;25
+Espinossauro;7;20000;18
+Braquiossauro;13;56000;15

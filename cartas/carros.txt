@@ -1,0 +1,9 @@
+Nome;Velocidade (km/h);Economia (km/l);Ano
+BYD Song Plus;170;22;2023
+Toyota Yaris Cross;175;20;2024
+Toyota Corolla Híbrido;180;18;2022
+Honda Civic;200;12;2019
+Porsche 911;310;9;2020
+Ferrari F40;324;6;1987
+Lamborghini Aventador;350;5;2011
+Bugatti Chiron;420;4;2016

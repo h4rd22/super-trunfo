@@ -1,0 +1,9 @@
+Nome;Peso (kg);Velocidade (km/h);Expectativa de vida (anos)
+Leão;190;80;14
+Elefante;6000;40;70
+Guepardo;50;110;12
+Cavalo;500;70;30
+Girafa;1200;60;25
+Urso Polar;450;45;32
+Lobo;40;75;16
+Tartaruga;300;1;150
